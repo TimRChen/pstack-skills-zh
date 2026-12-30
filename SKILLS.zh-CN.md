@@ -303,7 +303,7 @@
 - **预期产出：** 紧凑的现状简报、已有决策和下一步。
 
 ```text
-/recall 回顾我上次在匹配 Agent 项目做到哪里了。
+/recall 回顾当前仓库最近 7 天的工作：列出已验证状态、未完成项和下一步。
 ```
 
 ### [`/ketchup`](pstack/skills/ketchup/README.zh-CN.md) · 追平当前聊天的进展
