@@ -38,7 +38,14 @@ PStack 最重要的思路：**质量先于代码产量；用真实验证支撑�
 /plugin install pstack@cursor-plugins
 ```
 
-然后先配置，再调用 `/poteto-mode`。Claude Code 的插件命令可能带命名空间（例如 `/pstack:poteto-mode`）。上面安装的是**上游官方插件**，不是本仓库的改版；阅读本仓库中文手册可对照使用。如果要本地采用本仓库的双语 Skill，请按当前客户端所支持的本地插件/Skill 装载方式导入整个 `pstack/`，不要仅复制某个入口文件而丢掉依赖。工具权限、模型名称和 Cursor 专属能力需按实际环境判断。这里没有安装或运行第三方代码，也不声称跨平台完全兼容。
+**只想看中文说明：** 不用安装，直接打开 [60 个 Skill 中文详解](SKILLS.zh-CN.md)。
+
+**想运行 PStack：** 按对应客户端的命令安装上游官方插件，再对照中文手册使用。
+
+- Cursor：从 `/` 菜单选中 `/setup-pstack` 配置，再选 `/poteto-mode` 开始任务。
+- Claude Code：从命令菜单选择 `/pstack:setup-pstack`，再调用 `/pstack:poteto-mode`。上游 marketplace 安装的是[专门生成的 Claude Code 适配版本](https://github.com/cursor/plugins/blob/21a2ea88a5d73022a8f8079f6a710399e343113b/.claude-plugin/marketplace.json)，其插件入口位于 `harness/pstack/claude-code/`，而非本仓库的 `pstack/`。
+
+本仓库提供固定上游快照的中文导读和原版配套文件，不是独立的跨客户端安装发行版。安装后的上游版本可能与本导读不同；工具权限、模型名称和平台专属能力以实际环境为准。原版执行文件及依赖未逐字翻译，也未在具体客户端进行安装和完整运行测试。
 
 ## 全部 Skill：按使用场景索引
 
